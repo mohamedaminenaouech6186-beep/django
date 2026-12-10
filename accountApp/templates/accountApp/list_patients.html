@@ -1,0 +1,3 @@
+{% extends 'accountApp/base.html' %}
+{% block title %}Patients{% endblock %}
+{% block content %}<h1>Patients list</h1><ul>{% for patient in patients_list %}<li>{{ patient.username|capfirst }}</li>{% empty %}<li>No patients available.</li>{% endfor %}</ul>{% endblock %}

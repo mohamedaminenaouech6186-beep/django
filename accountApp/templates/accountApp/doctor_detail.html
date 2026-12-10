@@ -1,0 +1,3 @@
+{% extends 'accountApp/base.html' %}
+{% block title %}Doctor details{% endblock %}
+{% block content %}<h1>{{ doctor.username|capfirst }}</h1><p>License: {{ doctor.license_number }}</p><p>Created: {{ doctor.created_at|date:"Y-m-d" }}</p><h2>Specialties</h2><ul>{% for specialty in doctor.specialties.all %}<li>{{ specialty.name|capfirst }}</li>{% empty %}<li>No specialties.</li>{% endfor %}</ul><a href="{% url 'list_doctors' %}">Back to doctors</a>{% endblock %}

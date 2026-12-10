@@ -1,0 +1,6 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}Cabinet Medical{% endblock %}</title><link rel="stylesheet" href="{% static 'accountApp/style.css' %}"></head>
+<body>{% block header %}{% include 'accountApp/header.html' with greeting='Hello' username=user.username %}{% endblock %}
+<main>{% block content %}{% endblock %}</main>
+<footer>{% block footer %}Cabinet Medical — Django Chapter 4{% endblock %}</footer></body></html>

@@ -1,0 +1,3 @@
+{% extends 'accountApp/base.html' %}
+{% block title %}Doctors{% endblock %}
+{% block content %}<h1>Doctors list</h1>{% if doctors_list %}<ul>{% for doctor in doctors_list %}<li><a href="{% url 'doctor_detail' doctor.pk %}">{{ doctor.username|capfirst }}</a></li>{% endfor %}</ul>{% else %}<p>No doctors available.</p>{% endif %}{% endblock %}

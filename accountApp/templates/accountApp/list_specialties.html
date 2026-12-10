@@ -1,0 +1,3 @@
+{% extends 'accountApp/base.html' %}
+{% block title %}Specialties{% endblock %}
+{% block content %}<h1>Specialties list</h1><ul>{% for specialty in specialties_list %}<li>{{ specialty.name|capfirst }}</li>{% empty %}<li>No specialties available.</li>{% endfor %}</ul>{% endblock %}
