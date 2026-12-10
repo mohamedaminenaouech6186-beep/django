@@ -1,0 +1,3 @@
+{% extends 'accountApp/base.html' %}
+{% block title %}Appointment details{% endblock %}
+{% block content %}<h1>Appointment {{ appointment.pk }}</h1><p>Doctor: {{ appointment.doctor.username|capfirst }}</p><p>Patient: {{ appointment.patient.username|capfirst }}</p><p>Date: {{ appointment.appointment_date|date:"Y-m-d H:i" }}</p><p>Status: {{ appointment.get_status_display }}</p><p>Duration: {{ appointment.duration_minutes }} minutes</p><p>Reason: {{ appointment.reason }}</p><a href="{% url 'list_appointments' %}">Back to appointments</a>{% endblock %}
